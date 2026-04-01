@@ -1,0 +1,31 @@
+
+> general-logistics@0.1.0 lint
+> eslint
+
+
+C:\Users\USER\Documents\Projects\General Logistics\src\app\admin\dashboard\page.tsx
+  147:71  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  147:93  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\USER\Documents\Projects\General Logistics\src\app\api\auth\[...nextauth]\route.ts
+  12:36  warning  'req' is defined but never used           @typescript-eslint/no-unused-vars
+  28:32  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  34:39  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  36:26  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\USER\Documents\Projects\General Logistics\src\app\dashboard\page.tsx
+  4:19  warning  'Search' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\USER\Documents\Projects\General Logistics\src\app\layout.tsx
+  36:9  warning  Custom fonts not added in `pages/_document.js` will only load for a single page. This is discouraged. See: https://nextjs.org/docs/messages/no-page-custom-font  @next/next/no-page-custom-font
+
+C:\Users\USER\Documents\Projects\General Logistics\src\app\solutions\ecommerce\page.tsx
+  95:28  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\USER\Documents\Projects\General Logistics\src\app\tracking\page.tsx
+    4:18  warning  'Package' is defined but never used       @typescript-eslint/no-unused-vars
+    9:52  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  157:52  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+Γ£û 12 problems (8 errors, 4 warnings)
+
